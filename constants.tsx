@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { Activity, Zap, Baby, ShieldCheck, HeartPulse, Microscope } from 'lucide-react';
+import { Activity, Zap, Baby, ShieldCheck, HeartPulse, Microscope, Droplets } from 'lucide-react';
 import { MedicalTool } from './types';
 
 export const MEDICAL_TOOLS: MedicalTool[] = [
@@ -38,6 +38,15 @@ export const MEDICAL_TOOLS: MedicalTool[] = [
     icon: <ShieldCheck className="w-6 h-6" />,
     url: 'https://yimiaoiao.netlify.app/',
     color: 'from-purple-600 to-pink-500',
+    status: 'active'
+  },
+  {
+    id: 'coagulation',
+    title: '儿童出凝血异常辅助决策',
+    description: '针对儿童出凝血功能障碍的临床辅助评估与诊疗决策支持。',
+    icon: <Droplets className="w-6 h-6" />,
+    url: 'https://chuningxue.netlify.app/',
+    color: 'from-amber-500 to-orange-400',
     status: 'active'
   }
 ];
